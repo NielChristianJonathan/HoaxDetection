@@ -73,7 +73,7 @@ Analisis yang dilakukan meliputi:
 
 ## 5. Log Keputusan
 
-[TAUTAN_LOG_KEPUTUSAN](https://drive.google.com/file/d/1cA_7zagJJ-Iaj-kKuEakOwdDA19TyIqE/view?usp=drive_link)
+[Tautan_Log_Keputusan](https://drive.google.com/file/d/1cA_7zagJJ-Iaj-kKuEakOwdDA19TyIqE/view?usp=drive_link)
 
 ## 6. Arsitektur Model
 
@@ -135,7 +135,7 @@ Pendekatan ini bertujuan untuk mengadaptasi representasi bahasa model terhadap k
 
 ## 7. Log Eksperimen
 
-[TAUTAN_LOG_EKSPERIMEN](https://drive.google.com/file/d/1JXC17UG0VXG-OcWg0PNasSWvgN99onaD/view?usp=drive_link)
+[Tautan_Log_Eksperimen](https://drive.google.com/file/d/1kV8E9wo0ocxJ3PaZ8bUsc7VI8jBdy4nC/view?usp=drive_link)
 
 ## 8. Metrik Evaluasi
 
